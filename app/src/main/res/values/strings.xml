@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">MoneyMind</string>
+
+    <string name="welcome">Welcome Back!</string>
+    <string name="Username">Username</string>
+    <string name="pwd">Password</string>
+    <string name="loginBtn">login</string>
+    <string name="noAcc">dont_have_account</string>
+    <string name="signUp">SignUp</string>
+
+    <string name="balanceN">Balance</string>
+    <string name="currency">LKR</string>
+    <string name="amount">0.00</string>
+
+    <string name="headingMonth">Monthly Budget</string>
+    <string name="spent">Spent: </string>
+    <string name="spentAmt">500.00</string>
+    <string name="budget">Budget: </string>
+    <string name="budgetAmt">1000.00</string>
+
+    <string name="transHead">Recent Transactions</string>
+
+    <string name="addIn">Add Income</string>
+    <string name="addEx">Add Expense</string>
+    <string name="addTrans">Add Transaction</string>
+    <string name="allTrans">View All Transactions</string>
+
+    <string name="transTitle">Transaction Title</string>
+    <string name="transAmtEx">100.00</string>
+    <string name="category">Category</string>
+    <string name="exDate">20023-05-14</string>
+
+    <string name="title">Title</string>
+    <string name="Famount">Amount</string>
+    <string name="type">Type</string>
+    <string name="date">Date</string>
+
+    <string name="formTilte">Enter Title</string>
+    <string name="formAmt">Enter Amount</string>
+    <string name="formSelect">select</string>
+    <string name="formDate">Enter Date</string>
+
+    <string name="profile">Profile</string>
+    <string name="back">Back</string>
+    <string name="nameUser">Name</string>
+    <string name="nameEx">John Dave</string>
+    <string name="email">Email</string>
+    <string name="emailEx">someone@gmail.com</string>
+    <string name="phone">Phone</string>
+    <string name="phoneEx">XXX-XXXXXXXX</string>
+    <string name="edit_profile">Edit Profile</string>
+
+</resources>
